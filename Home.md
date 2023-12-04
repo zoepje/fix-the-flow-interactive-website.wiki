@@ -5,6 +5,8 @@ Inhoudsopgave:
 * [Integreren](https://github.com/zoepje/fix-the-flow-interactive-website/wiki/4.-Integreren)
 * [Testen](https://github.com/zoepje/fix-the-flow-interactive-website/wiki/5.-Testen)
 
+
+
 Definitions of done:
 * Je hebt een interactie gecodeerd en het proces en eindresultaat gedocumenteerd in de Readme
 * Je hebt een code/design review gedaan, issues aangemaakt en de feedback verwerkt
